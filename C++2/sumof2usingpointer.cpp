@@ -1,0 +1,22 @@
+#include<iostream>
+using namespace std;
+int main(){
+   // int x = 6;
+    /*int y = 7;
+     int* p1 = &x;
+     int* p2 = &y;
+     cout<<*p1<<*p2<<endl;
+     cout<<*p1 + *p2;*/
+
+
+  int x,y;
+int* p1 = &x;
+int* p2 =&y;
+cout<<"enter 1st no.";
+cin>>*p1;
+cout<<"enter 2nd no.";
+cin>>*p2;
+cout<<x+y;
+
+
+}
